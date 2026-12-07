@@ -13,6 +13,25 @@ Run our tools in your own environment, with your infrastructure, identity, and d
 
 Both projects are available under the Apache-2.0 license and are free to use and self-host. You cover your own infrastructure and any third-party service costs. Consulting services are optional.
 
+## Client work in progress
+
+Not everything we build is open source. Some projects are built for one customer, and their source code stays private. We share their status here.
+
+### Personal shopper assistant (private pilot)
+
+A WhatsApp assistant built for a personal shopper business. A customer writes in English or Spanish, an AI agent finds the product in the shop's catalog, the shopper approves the quote, the customer confirms it, and the order is recorded in Google Sheets. The agent only proposes: prices, stock checks, approvals, and order records are controlled by code and by people.
+
+| | Status as of December 2026 |
+| --- | --- |
+| **Working today** | The assistant is deployed and answers real WhatsApp messages. The AI agent understands requests in English and Spanish, looks products up in the shop's catalog, and asks follow-up questions when details are missing. |
+| **Built, in testing** | Quote approval by the shopper, confirmation by the customer, and requests for products from outside stores that the shopper reviews by hand. |
+| **What is holding us back** | WhatsApp's 24-hour rule. A business can only send a normal message to someone within 24 hours of that person's last message. When the window closes, approval requests to the shopper and quotes to the customer have to wait until they write again, so a full order cannot always finish on its own. Solving this is our current focus. |
+| **Aiming for** | A dependable assistant that the shopper uses daily with real customers, with orders that complete from first message to confirmation, then support for product photos. |
+
+This is a custom build for one customer. It is not an open-source release and not a packaged product. The source is private because the system handles real customer conversations.
+
+Built with Python, FastAPI, LangGraph, Gemini, the WhatsApp Cloud API, and Google Sheets.
+
 ## Consulting, implementation, and tailored engineering
 
 We offer services across:
