@@ -32,6 +32,16 @@ This is a custom build for one customer. It is not an open-source release and no
 
 Built with Python, FastAPI, LangGraph, Gemini, the WhatsApp Cloud API, and Google Sheets.
 
+**What the work shows so far.** The assistant is not finished, but building it has already covered:
+
+- **Meta platform:** a direct WhatsApp Cloud API integration with signed webhooks, delivery receipts, and the 24-hour messaging rules.
+- **Google Cloud:** Gemini models with tool calling, service accounts, and the Google Sheets API.
+- **Data engineering:** a durable message inbox, duplicate detection, order records that are written exactly once, and spreadsheet layouts that can change without breaking the code.
+- **Model context:** control over what enters the model's context window, with bounded conversation history, a public-field allowlist for catalog data, outside web pages treated as untrusted, and hard limits on model calls per message.
+- **Operations:** a containerized deployment with automated tests, recovery after crashes, and a $50 monthly budget ceiling.
+
+The agent work is led by [Andres Linero](https://www.linkedin.com/in/andres-linero-7bb884332/).
+
 ## Consulting, implementation, and tailored engineering
 
 We offer services across:
