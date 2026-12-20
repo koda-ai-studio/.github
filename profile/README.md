@@ -9,9 +9,10 @@ Run our tools in your own environment, with your infrastructure, identity, and d
 | Project and quickstart | What it does |
 | --- | --- |
 | [agent-bom](https://github.com/koda-ai-studio/agent-bom#readme) | Security scanning and a self-hosted control plane for AI, MCP, and cloud infrastructure. |
+| [cloud-ai-security-skills](https://github.com/koda-ai-studio/cloud-ai-security-skills#quickstart) | Analyze cloud and MCP logs, detect suspicious activity and plan remediation with human approval. |
 | [grc-lake](https://github.com/koda-ai-studio/grc-lake#readme) | Collect read-only compliance evidence, evaluate controls, and export reviewable audit workpapers. |
 
-Both projects are available under the Apache-2.0 license and are free to use and self-host. You cover your own infrastructure and any third-party service costs. Consulting services are optional.
+All three projects are available under the Apache-2.0 license and are free to use and self-host. You cover your own infrastructure and any third-party service costs. Consulting services are optional.
 
 ## Client work in progress
 
